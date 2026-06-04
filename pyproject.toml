@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g502-led-off"
+version = "1.0.0"
+description = "Persistently turn off the RGB LEDs on a Logitech G502 HERO, without running G HUB."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Mario Hachemer" }]
+keywords = ["logitech", "g502", "hero", "led", "rgb", "hid++", "hidapi", "macos"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware",
+]
+dependencies = ["hidapi>=0.12"]
+
+[project.urls]
+Homepage = "https://github.com/Roritharr/logitech-g502-led-off"
+Issues = "https://github.com/Roritharr/logitech-g502-led-off/issues"
+
+[project.scripts]
+g502-led-off = "g502_led_off.__main__:main"
+
+[tool.setuptools]
+packages = ["g502_led_off"]
